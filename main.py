@@ -17,10 +17,10 @@ PITCH = (
     "fast, so you race her outline to the right shelf \u2014 bottled "
     "apologies, spare keys, unsent letters \u2014 and press the words "
     "she forgot into her hands before she vanishes.\n"
-    "Each night the shop restocks from a different decade, so the "
-    "shelves, the ghosts and their lists never repeat, and the regulars "
-    "remember exactly what you sold them last time \u2014 and come back "
-    "asking for the next thing they left unsaid."
+    "Each night the shop restocks from a new decade \u2014 1920s bottled "
+    "apologies, 1980s spare keys, 2020s unsent texts \u2014 so no shelf, "
+    "ghost or list ever repeats, and regulars remember what you sold "
+    "them and return with the next thing they left unsaid."
 )
 
 
